@@ -5,11 +5,14 @@
 #include "tokenizer.hpp"
 #include "inverted_index.hpp"
 
+#include <cstddef>
+#include <string>
+#include <vector>
 
 struct SearchResult {
-    int document_id;
+    int document_id = 0;
     std::string path;
-    double score;
+    double score = 0.0;
     std::vector<std::string> matched_tokens;
 };
 
