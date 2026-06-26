@@ -1,0 +1,3 @@
+Machine learning systems use data, models, training, and evaluation.
+Neural networks learn from examples.
+Large models require careful optimization and memory management.

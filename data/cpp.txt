@@ -1,0 +1,3 @@
+C++ is a systems programming language.
+Modern C++ uses RAII, ownership, move semantics, and smart pointers.
+Memory management is explicit but can be safe when using standard library tools.
