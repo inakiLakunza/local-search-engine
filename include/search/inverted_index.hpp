@@ -3,7 +3,9 @@
 
 #include "document.hpp"
 
+#include <string>
 #include <unordered_map>
+#include <vector>
 
 
 class InvertedIndex {
